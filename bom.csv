@@ -1,32 +1,10 @@
 Item,Description,Quantity,Unit Price ($),Total Price ($),URL,Running Total ($ with Tax)
-Raspberry Pi Pico,The main MCU on the keyboard,1,$5.00,$5.00,https://www.adafruit.com/product/5525?src=raspberrypi,$5.47
-SK6812MINI-E,LEDs on the board,8,$0.08,$0.66,https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201,$6.19
-Durock hotswap switches,Sockets for the key switches,75 (min pack of 110),$12.99,$12.99,https://a.co/d/9lyxe6m,$20.38
-Resistor,the resistor on the LED pins,1,$0.01,$0.01,https://jlcpcb.com/partdetail/22829-RS03K331JT/C22104,$20.39
-Capacitor (0.1uF),The capacitors on the LEDs power,7,$0.003,$0.02,https://jlcpcb.com/partdetail/1942-CL10B104KA8NNNC/C1590,$20.41
-Rotary Encoder,the knob on my board,2,$1.99,$3.98,https://keeb.io/products/rotary-encoder-ec11,$24.76
-1N4148 Diodes,the per key diodes for the keyboard matrix,75,$0.039,$2.93,https://www.digikey.com/en/products/detail/onsemi/1N4148/458603,$27.96
-PCB,the main pcb board from jlcpcb,1,$21.90,$21.90,JLCPCB quote,$51.89
-Mechanical Switches,the switches that go into the sockets,.,$13.99,$27.98,https://a.co/d/5nnUy1o,$82.46
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
-,,,,,,
+Raspberry Pi Pico,The main MCU on the keyboard,1,$5.00 ,$5.00 ,https://www.adafruit.com/product/5525?src=raspberrypi,$5.47 
+SK6812MINI-E,LEDs on the board,8,$0.08 ,$0.66 ,https://jlcpcb.com/partdetail/OPSCOOptoelectronics-SK6812MINIE/C5149201,$6.19 
+Durock hotswap switches,Sockets for the key switches,75 (min pack of 110),$12.99 ,$12.99 ,https://a.co/d/9lyxe6m,$20.38 
+Resistor,the resistor on the LED pins,1,$0.01 ,$0.01 ,https://jlcpcb.com/partdetail/22829-RS03K331JT/C22104,$20.39 
+Capacitor (0.1uF),The capacitors on the LEDs power,7,$0.00 ,$0.02 ,https://jlcpcb.com/partdetail/1942-CL10B104KA8NNNC/C1590,$20.41 
+Rotary Encoder,the knob on my board,2,$1.99 ,$3.98 ,https://keeb.io/products/rotary-encoder-ec11,$24.76 
+1N4148 Diodes,the per key diodes for the keyboard matrix,75,$0.04 ,$2.93 ,https://www.digikey.com/en/products/detail/onsemi/1N4148/458603,$27.96 
+PCB,the main pcb board from jlcpcb,1,$21.90 ,$21.90 ,JLCPCB quote,$51.89 
+Mechanical Switches,the switches that go into the sockets,75 (2 packs of 45),$13.99 ,$27.98 ,https://a.co/d/5nnUy1o,$82.46 

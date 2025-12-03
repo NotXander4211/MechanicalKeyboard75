@@ -31,7 +31,7 @@ The CAD case is made up of 3 major parts, the top plate, bottom plate, and botto
 | <img src=Images/image6.webp> | <img src=Images/image7.webp> | <img src=Images/image8.webp> |
 
 This is the full CAD with the mechanical parts added in: 
-<img src=Images/image9.webp>
+<img src=Images/image9.png>
 
 ## PCB
 
@@ -69,4 +69,4 @@ PS. I lost track of time when working on this project, so make sure you take bre
 | Rotary Encoder           | The knob on my board                           | 2                      | $1.99          | $3.98            | https://keeb.io/products/rotary-encoder-ec11                                                 | $24.76                      |
 | 1N4148 Diodes            | The per-key diodes for the keyboard matrix     | 75                     | $0.039         | $2.93            | https://www.digikey.com/en/products/detail/onsemi/1N4148/458603                             | $27.96                      |
 | PCB                      | The main PCB board from JLCPCB                 | 1                      | $21.90         | $21.90           | JLCPCB quote                                                                                 | $51.89                      |
-| Mechanical Switches      | The switches that go into the sockets          | .                      | $13.99         | $27.98           | https://a.co/d/5nnUy1o                                                                        | $82.46                      |
+| Mechanical Switches      | The switches that go into the sockets          | 75 (2 packs of 45)                      | $13.99         | $27.98           | https://a.co/d/5nnUy1o                                                                        | $82.46                      |
